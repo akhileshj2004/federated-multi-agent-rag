@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  federated_server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./src:/app/src
+    environment:
+      - FL_SERVER_PORT=5000
+
+  federated_client:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./src:/app/src
+    environment:
+      - FL_CLIENT_PORT=5001
+      - FL_SERVER_URL=federated_server:5000
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./src:/app/src
+    environment:
+      - API_PORT=8000
+      - FL_SERVER_URL=federated_server:5000
+
+  redis:
+    image: "redis:alpine"
+    ports:
+      - "6379:6379"

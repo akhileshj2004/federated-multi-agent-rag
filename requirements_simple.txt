@@ -1,0 +1,10 @@
+# Minimal requirements to run chatbot.py
+# Install with:  pip install -r requirements_simple.txt
+
+chromadb>=0.4.22
+sentence-transformers>=2.3.1
+ollama>=0.1.7
+
+# Pin to 5.x - satisfies flwr(>=5.28), grpcio(<6), streamlit(<6)
+protobuf>=5.28.0,<6.0.0
+typer>=0.12.5,<0.21.0

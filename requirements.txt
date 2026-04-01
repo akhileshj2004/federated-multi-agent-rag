@@ -1,0 +1,51 @@
+# Core Dependencies
+python-dotenv==1.0.1
+pydantic==2.6.1
+pydantic-settings==2.2.1
+
+# LangChain & LangGraph for Multi-Agent System
+langchain==0.1.9
+langchain-community==0.0.24
+langchain-core==0.1.27
+langgraph==0.0.26
+
+# Vector Store & Embeddings
+chromadb==0.4.22
+sentence-transformers==2.3.1
+
+# Ollama Integration
+ollama==0.1.7
+
+# Audio Processing
+SpeechRecognition==3.10.1
+pyaudio==0.2.14
+pydub==0.25.1
+
+# Federated Learning
+flwr==1.7.0
+torch==2.2.0
+torchvision==0.17.0
+torchaudio==2.2.0
+
+# PEFT for LoRA (Low-Rank Adaptation)
+peft==0.9.0
+bitsandbytes==0.42.0
+transformers==4.38.1
+accelerate==0.27.2
+datasets==2.17.1
+
+# Utilities
+numpy==1.26.4
+pandas==2.2.0
+tqdm==4.66.2
+loguru==0.7.2
+
+# API (Optional)
+fastapi==0.109.2
+uvicorn==0.27.1
+
+# Testing & Development
+pytest>=8.0.0
+pytest-asyncio>=0.23.4
+black>=24.1.1
+isort>=5.13.2
